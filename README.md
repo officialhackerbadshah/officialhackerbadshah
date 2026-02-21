@@ -56,22 +56,10 @@ Automated systems to streamline social media & business tasks.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=officialhackerbadshah&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
-
-## 🤝 Let's Connect
-
-- 💼 Available for freelance projects
-- 📧 Email: your-email@example.com
-- 🌐 Portfolio: coming soon
-- 🔗 LinkedIn: your-link
-- 📷 Instagram: your-link
-
----
-
-## ⚡ Philosophy
 
 > “Build systems. Create value. Stay consistent.”
 
